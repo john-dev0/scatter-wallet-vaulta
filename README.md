@@ -1,33 +1,56 @@
-# Scatter Desktop
+## Scatter Wallet desktop
 
-Scatter desktop is a cutting-egde wallet for blockchain as well as a global local-machine authentication provider.
+> **Desktop wallet** for Vaulta (formerly EOS) and connected chains. Secure key management, transaction signing, and multi-network support — all in one native app.
 
-## Installation
+---
 
-#### [CLICK HERE AND GRAB THE LATEST RELEASE](https://github.com/GetScatter/ScatterDesktop/releases)
-Once you have a release build just install it and away you go.
+## Features
+- **Vaulta & EOS support** + Ethereum, Tron, and more
+- Local private key vault, offline safety
+- One-click dApp connections
+- Cross-platform desktop builds
 
+---
 
+## Download
+Grab the latest desktop release for your OS here:  
+[➡ Latest Releases](https://github.com/john-dev0/scatter-wallet-vaulta/releases)
 
-### Running in development mode
+---
 
-This runs best with `node v10.15.3` and `electron v5.0.1`
+## Development Setup
+Best results with:
+- **Node**: v10.15.3  
+- **Electron**: v5.0.1  
 
-- clone the repo
-- run `yarn install` to install the dependencies.
-- run `electron .` or `./node_modules/.bin/electron .` from the directory to start electron.
+### Steps
+```bash
+# Clone this repo
+git clone https://github.com/john-dev0/scatter-wallet-vaulta.git
+cd scatter-wallet-vaulta
 
-You will also need [ScatterEmbed](https://github.com/GetScatter/ScatterEmbed) running locally as this desktop client simply runs the wallet
-software that protects keys and controls encryption.
+# Install dependencies
+yarn install
 
-Edit the `.env` file to point to your locally running version of Scatter Embed, or leave it as-is to run it with our live version.
+# Run in development
+electron .
+# or
+./node_modules/.bin/electron .
+```
 
+You will also need **ScatterEmbed** running locally — this desktop app acts as the secure front-end for key storage and encryption.  
 
+Edit `.env` to point to your local ScatterEmbed instance, or leave defaults to connect to the live service.
 
-### Building
+---
 
-- `npm run release-mac` or `npm run release-windows` or `npm run release-linux` ( you must build from the target machine )
+## Building
+Build from the target platform:
+```bash
+npm run release-mac
+npm run release-windows
+npm run release-linux
+```
 
-
-
-
+---
+**For developers who value control, privacy, and precision.**
